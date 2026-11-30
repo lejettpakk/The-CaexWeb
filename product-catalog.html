@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>The CaexWeb | Marketplace</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+          
+          
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+    <img src="images/THECAEXWEB_TitleCard.png"
+         alt="The CaexWeb Logo"
+         class="site-logo">
+</a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+
+                        <a class="nav-link"
+                           href="index.html">
+
+                            Home
+
+                        </a>
+
+                    </li>
+
+                    <li class="nav-item">
+
+                        <a class="nav-link active"
+                           href="product-catalog.html">
+
+                            Marketplace
+
+                        </a>
+
+                    </li>
+
+                    <li class="nav-item">
+    <a class="nav-link"
+       href="contact-us.html">
+        Guild Hall
+    </a>
+</li>
+
+<li class="nav-item marketplace-ui">
+
+    <div class="wallet-display">
+
+        <img src="images/78.png"
+             alt="Crowns">
+
+        <span id="walletTotal">
+            0
+        </span>
+
+    </div>
+
+    <button id="bagButton"
+            class="bag-display">
+
+        👜 Bag
+
+        <span id="bagCount">
+            0
+        </span>
+
+    </button>
+
+</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="catalog-hero">
+
+        <div class="container text-center">
+
+            <img src="images/Marketplace_TitleCard.png"
+     alt="Marketplace"
+     class="marketplace-logo">
+
+            <p class="lead">
+
+                Discover rare treasures, magical
+                relics, enchanted equipment, and
+                legendary artifacts from merchants
+                throughout the floating kingdoms.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- SEARCH -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-8">
+
+                    <input type="text"
+                           id="searchInput"
+                           class="form-control form-control-lg"
+                           placeholder="Search for items, merchants, rarities...">
+
+                    <div id="searchResults"
+                         class="mt-4"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LEGENDARY COLLECTION -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="category-banner">
+    <img src="images/headers/Legendary.png"
+         alt="Legendary">
+</div>
+
+<p class="merchant-description">
+    Premium alchemical supplies for adventurers,
+    miners, and explorers.
+</p>
+
+            <div class="item-grid">
+
+                <div class="item-card legendary">
+
+                    <span class="rarity-badge">
+                        Legendary
+                    </span>
+
+                    <img src="images/25.png"
+                         class="item-image"
+                         alt="The Light">
+
+                    <h4>The Light</h4>
+
+                    <p>
+                        Absorbs magic damage every
+                        15 seconds.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        28,000
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+                </div>
+
+                <div class="item-card legendary">
+
+                    <span class="rarity-badge">
+                        Legendary
+                    </span>
+
+                    <img src="images/26.png"
+                         class="item-image"
+                         alt="The Shadow">
+
+                    <h4>The Shadow</h4>
+
+                    <p>
+                        Absorbs melee damage every
+                        10 seconds.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        28,000
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+                </div>
+
+                <div class="item-card legendary">
+
+                    <span class="rarity-badge">
+                        Legendary
+                    </span>
+
+                    <img src="images/41.png"
+                         class="item-image"
+                         alt="Orbanna">
+
+                    <h4>Orbanna</h4>
+
+                    <p>
+                        A legendary wand favored
+                        by archmages.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        35,000
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+             
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LAUFEY -->
+<section id="laufey"
+         class="merchant-section">
+    <section class="merchant-section">
+
+        <div class="container">
+
+           <div class="category-banner">
+    <img src="images/headers/Potions_TitleBanner.png"
+         alt="Potions">
+</div>
+
+<p class="merchant-description">
+    Premium alchemical supplies for adventurers,
+    miners, and explorers.
+</p>
+
+            <div class="item-grid">
+
+                <div class="item-card common">
+
+                    <span class="rarity-badge">
+                        Common
+                    </span>
+
+                    <img src="images/3.png"
+                         class="item-image">
+
+                    <h4>Vitality Vial</h4>
+
+                    <p>
+                        Gain +2 health points
+                        for 1 minute.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        250
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+                </div>
+
+                <div class="item-card common">
+
+                    <span class="rarity-badge">
+                        Common
+                    </span>
+
+                    <img src="images/4.png"
+                         class="item-image">
+
+                    <h4>Living Mana Vial</h4>
+
+                    <p>
+                        Mana regeneration boosted
+                        for 1 minute.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        280
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+                </div>
+
+                <div class="item-card common">
+
+                    <span class="rarity-badge">
+                        Common
+                    </span>
+
+                    <img src="images/5.png"
+                         class="item-image">
+
+                    <h4>Anti-Venom Vial</h4>
+
+                    <p>
+                        Instantly cures poison.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        220
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+                </div>
+
+                <div class="item-card uncommon">
+
+                    <span class="rarity-badge">
+                        Uncommon
+                    </span>
+
+                    <img src="images/6.png"
+                         class="item-image">
+
+                    <h4>Runner's Vial</h4>
+
+                    <p>
+                        Boost agility for 1 minute.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        300
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+                </div>
+
+                <div class="item-card uncommon">
+
+                    <span class="rarity-badge">
+                        Uncommon
+                    </span>
+
+                    <img src="images/7.png"
+                         class="item-image">
+
+                    <h4>Digger's Vial</h4>
+
+                    <p>
+                        Mining haste for 1 minute.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        320
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PLOUGHTARK -->
+
+    <section id="ploughtark"
+         class="merchant-section">
+
+    <section class="merchant-section">
+
+        <div class="container">
+
+            <div class="category-banner">
+    <img src="images/headers/Emporium_TitleBanner.png"
+         alt="Emporium">
+</div>
+
+<p class="merchant-description">
+    Premium alchemical supplies for adventurers,
+    miners, and explorers.
+</p>
+
+            <div class="item-grid">
+
+                <div class="item-card rare">
+
+                    <span class="rarity-badge">
+                        Rare
+                    </span>
+
+                    <img src="images/18.png"
+                         class="item-image">
+
+                    <h4>Hallaya Sapphire</h4>
+
+                    <p>
+
+                        Stock: 3
+
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        4,500
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+                </div>
+
+                <div class="item-card rare">
+
+                    <span class="rarity-badge">
+                        Rare
+                    </span>
+
+                    <img src="images/19.png"
+                         class="item-image">
+
+                    <h4>Golden Amber</h4>
+
+                    <p>
+
+                        Stock: 2
+
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        3,900
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+                </div>
+
+                <div class="item-card rare">
+
+                    <span class="rarity-badge">
+                        Rare
+                    </span>
+
+                    <img src="images/20.png"
+                         class="item-image">
+
+                    <h4>Tourmaline</h4>
+
+                    <p>
+
+                        Stock: 4
+
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        3,200
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+                </div>
+
+                <div class="item-card epic">
+
+                    <span class="rarity-badge">
+                        Epic
+                    </span>
+
+                    <img src="images/81.png"
+                         class="item-image">
+
+                    <h4>Sea Diamond</h4>
+
+                    <p>
+
+                        Stock: 1
+
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        8,500
+
+                    </div>
+
+                    <button class="add-bag-btn">
+
+                        Add To Bag
+
+                    </button>
+
+                </div>
+
+                                <div class="item-card rare">
+
+                    <span class="rarity-badge">
+                        Rare
+                    </span>
+
+                    <img src="images/21.png"
+                         class="item-image">
+
+                    <h4>Ambergite Essence</h4>
+
+                    <p>
+                        Gain +3 Defense Points while equipped.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        7,000
+
+                    </div>
+
+                    <button class="add-bag-btn">
+                        Add To Bag
+                    </button>
+
+                </div>
+
+                <div class="item-card rare">
+
+                    <span class="rarity-badge">
+                        Rare
+                    </span>
+
+                    <img src="images/22.png"
+                         class="item-image">
+
+                    <h4>Hallaya Orb</h4>
+
+                    <p>
+                        Small passive mana regeneration.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        7,500
+
+                    </div>
+
+                    <button class="add-bag-btn">
+                        Add To Bag
+                    </button>
+
+                </div>
+
+                <div class="item-card rare">
+
+                    <span class="rarity-badge">
+                        Rare
+                    </span>
+
+                    <img src="images/23.png"
+                         class="item-image">
+
+                    <h4>Spore Orb</h4>
+
+                    <p>
+                        Poison immunity with 30 second cooldown.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        8,000
+
+                    </div>
+
+                    <button class="add-bag-btn">
+                        Add To Bag
+                    </button>
+
+                </div>
+
+                <div class="item-card epic">
+
+                    <span class="rarity-badge">
+                        Epic
+                    </span>
+
+                    <img src="images/24.png"
+                         class="item-image">
+
+                    <h4>Crimson Orb</h4>
+
+                    <p>
+                        Grants small life regeneration.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        13,000
+
+                    </div>
+
+                    <button class="add-bag-btn">
+                        Add To Bag
+                    </button>
+
+                </div>
+
+                <div class="item-card legendary">
+
+                    <span class="rarity-badge">
+                        Legendary
+                    </span>
+
+                    <img src="images/25.png"
+                         class="item-image">
+
+                    <h4>The Light</h4>
+
+                    <p>
+                        Absorb magical attacks.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        28,000
+
+                    </div>
+
+                    <button class="add-bag-btn">
+                        Add To Bag
+                    </button>
+
+                </div>
+
+                <div class="item-card legendary">
+
+                    <span class="rarity-badge">
+                        Legendary
+                    </span>
+
+                    <img src="images/26.png"
+                         class="item-image">
+
+                    <h4>The Shadow</h4>
+
+                    <p>
+                        Absorb melee attacks.
+                    </p>
+
+                    <div class="price">
+
+                        
+
+
+                        28,000
+
+                    </div>
+
+                    <button class="add-bag-btn">
+                        Add To Bag
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SERRAUP -->
+
+    <section id="serraup"
+         class="merchant-section">
+
+    <section class="merchant-section">
+
+        <div class="container">
+
+            <div class="category-banner">
+    <img src="images/headers/Magic_TitleBanner.png"
+         alt="Magic">
+</div>
+
+<p class="merchant-description">
+    Premium alchemical supplies for adventurers,
+    miners, and explorers.
+</p>
+
+            <div class="item-grid">
+
+                <div class="item-card rare">
+                    <span class="rarity-badge">Rare</span>
+                    <img src="images/39.png" class="item-image">
+                    <h4>Tourmaline Wand</h4>
+                    <div class="price">
+8,500</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card rare">
+                    <span class="rarity-badge">Rare</span>
+                    <img src="images/80.png" class="item-image">
+                    <h4>Hallaya Wand</h4>
+                    <div class="price">
+9,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card epic">
+                    <span class="rarity-badge">Epic</span>
+                    <img src="images/40.png" class="item-image">
+                    <h4>Henniway</h4>
+                    <div class="price">
+15,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card epic">
+                    <span class="rarity-badge">Epic</span>
+                    <img src="images/42.png" class="item-image">
+                    <h4>Stargayzer</h4>
+                    <div class="price">
+16,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card epic">
+                    <span class="rarity-badge">Epic</span>
+                    <img src="images/77.png" class="item-image">
+                    <h4>Starfender</h4>
+                    <div class="price">
+17,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card legendary">
+                    <span class="rarity-badge">Legendary</span>
+                    <img src="images/41.png" class="item-image">
+                    <h4>Orbanna</h4>
+                    <div class="price">
+35,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GULLIAN -->
+
+    <section id="gullian"
+         class="merchant-section">
+
+    <section class="merchant-section">
+
+        <div class="container">
+
+            <div class="category-banner">
+    <img src="images/headers/Weapons_TitleBanner.png"
+         alt="Weapons">
+</div>
+
+<p class="merchant-description">
+    Premium alchemical supplies for adventurers,
+    miners, and explorers.
+</p>
+
+            <div class="item-grid">
+
+                <div class="item-card rare">
+                    <span class="rarity-badge">Rare</span>
+                    <img src="images/9.png" class="item-image">
+                    <h4>Revanika Spikes</h4>
+                    <div class="price">
+8,800</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card rare">
+                    <span class="rarity-badge">Rare</span>
+                    <img src="images/10.png" class="item-image">
+                    <h4>Crimson Thorns</h4>
+                    <div class="price">
+9,200</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card epic">
+                    <span class="rarity-badge">Epic</span>
+                    <img src="images/11.png" class="item-image">
+                    <h4>Leering Shadow</h4>
+                    <div class="price">
+15,500</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card uncommon">
+                    <span class="rarity-badge">Uncommon</span>
+                    <img src="images/50.png" class="item-image">
+                    <h4>Iron Blade</h4>
+                    <div class="price">
+2,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card rare">
+                    <span class="rarity-badge">Rare</span>
+                    <img src="images/37.png" class="item-image">
+                    <h4>Pirata Cutlass</h4>
+                    <div class="price">
+8,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card epic">
+                    <span class="rarity-badge">Epic</span>
+                    <img src="images/49.png" class="item-image">
+                    <h4>Stormrager</h4>
+                    <div class="price">
+15,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card epic">
+                    <span class="rarity-badge">Epic</span>
+                    <img src="images/46.png" class="item-image">
+                    <h4>Dawner</h4>
+                    <div class="price">
+16,500</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card legendary">
+                    <span class="rarity-badge">Legendary</span>
+                    <img src="images/48.png" class="item-image">
+                    <h4>Pioneer</h4>
+                    <div class="price">
+30,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card common">
+                    <span class="rarity-badge">Common</span>
+                    <img src="images/52.png" class="item-image">
+                    <h4>Mahogany Bow</h4>
+                    <div class="price">
+1,500</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card rare">
+                    <span class="rarity-badge">Rare</span>
+                    <img src="images/55.png" class="item-image">
+                    <h4>Spiderfang Shooter</h4>
+                    <div class="price">
+8,500</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card epic">
+                    <span class="rarity-badge">Epic</span>
+                    <img src="images/54.png" class="item-image">
+                    <h4>Gengarion</h4>
+                    <div class="price">
+18,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card legendary">
+                    <span class="rarity-badge">Legendary</span>
+                    <img src="images/53.png" class="item-image">
+                    <h4>The Enlightened</h4>
+                    <div class="price">
+32,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ATALLAN -->
+
+    <section id="atallan"
+         class="merchant-section">
+
+    <section class="merchant-section">
+
+        <div class="container">
+
+            <div class="category-banner">
+    <img src="images/headers/Armor_TitleBanner.png"
+         alt="Armor">
+</div>
+
+<p class="merchant-description">
+    Premium alchemical supplies for adventurers,
+    miners, and explorers.
+</p>
+
+            <div class="item-grid">
+
+                <div class="item-card epic">
+                    <span class="rarity-badge">Epic</span>
+                    <img src="images/91.png" class="item-image">
+                    <h4>Vathallah's Crest Armor</h4>
+                    <div class="price">
+22,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card epic">
+                    <span class="rarity-badge">Epic</span>
+                    <img src="images/92.png" class="item-image">
+                    <h4>Hallaya Gold Armor</h4>
+                    <div class="price">
+24,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card legendary">
+                    <span class="rarity-badge">Legendary</span>
+                    <img src="images/93.png" class="item-image">
+                    <h4>Sea Diamond Armor</h4>
+                    <div class="price">
+27,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card rare">
+                    <span class="rarity-badge">Rare</span>
+                    <img src="images/94.png" class="item-image">
+                    <h4>Neva Baddah Mi Armor</h4>
+                    <div class="price">
+20,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+                <div class="item-card legendary">
+                    <span class="rarity-badge">Legendary</span>
+                    <img src="images/95.png" class="item-image">
+                    <h4>General Zozin Armor</h4>
+                    <div class="price">
+35,000</div>
+                    <button class="add-bag-btn">Add To Bag</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="bg-black text-white text-center py-4">
+
+        <h3>
+            THE CAEXWEB
+        </h3>
+
+        <p>
+            Commerce Beyond The Clouds
+        </p>
+
+        <div>
+
+            <a href="index.html"
+               class="text-white mx-2">
+                Home
+            </a>
+
+            <a href="product-catalog.html"
+               class="text-white mx-2">
+                Marketplace
+            </a>
+
+            <a href="contact-us.html"
+               class="text-white mx-2">
+                Guild Hall
+            </a>
+
+        </div>
+
+        <p class="mt-3">
+            © 2026 The CaexWeb Trading Consortium
+        </p>
+
+    </footer>
+
+    <div id="bagPopup">
+
+    <strong>Added To Bag</strong>
+
+    <div id="bagPopupText"></div>
+
+</div>
+
+<div id="bagPanel">
+    <h3 class="bag-title">
+    My Bag
+</h3>
+
+    <div id="bagItems"></div>
+
+  <button
+    id="checkoutBtn"
+    class="bag-checkout-btn">
+
+    Proceed to Checkout
+
+</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
